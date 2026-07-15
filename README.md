@@ -1,56 +1,64 @@
-# Welcome to your Expo app 👋
+# Gestor de Pagos y Finanzas Personales 📱💰
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Una aplicación móvil moderna, rápida y completamente offline para gestionar tus finanzas personales, controlar tus gastos y llevar un seguimiento detallado de tus compras en cuotas.
 
-## Get started
+Construida con **React Native**, **Expo (SDK 57)**, **Expo Router** y **SQLite** nativo.
 
-1. Install dependencies
+## ✨ Características Principales
 
+* **Dashboard Interactivo:** Visualiza al instante tu saldo, total de ingresos, gastos del mes y un desglose gráfico de en qué categorías estás gastando tu dinero.
+* **Alertas Inteligentes:** Si tienes deudas pendientes por pagar en tus cuotas, el sistema te mostrará una alerta sutil en la pantalla principal.
+* **Gestor de Transacciones:** Registra fácilmente tus ingresos y gastos categorizados (Sueldo, Comida, Transporte, Ocio, Computador, etc.).
+* **Control Avanzado de Cuotas:** 
+  * Añade compras financiadas indicando el número de cuotas, el día de vencimiento y el mes de inicio.
+  * Modifica cualquier aspecto de tus cuotas en cualquier momento.
+  * Lleva un control visual mediante una barra de progreso que te muestra cuántas cuotas has pagado y cuántas faltan.
+  * Fechas de próximo pago auto-calculadas inteligentemente.
+* **Eliminación Segura:** Mantén pulsada cualquier transacción o tarjeta para eliminar el registro de tu base de datos de manera limpia.
+* **Diseño UI/UX Premium:** Interfaz minimalista, fluida, y con un elegante modo oscuro optimizado para no cansar la vista.
+* **100% Offline y Seguro:** Toda tu información financiera se almacena de forma persistente y local en tu dispositivo gracias a la base de datos nativa SQLite. Sin servidores de terceros.
+
+## 🛠️ Tecnologías Usadas
+
+* [React Native](https://reactnative.dev/)
+* [Expo](https://expo.dev/) (SDK 57)
+* Expo Router (Navegación basada en archivos)
+* Expo SQLite (Persistencia de base de datos nativa)
+* Zustand (Manejo de estado global ligero)
+* Lucide React Native (Iconografía)
+
+## 🚀 Instalación y Uso Local
+
+Asegúrate de tener Node.js instalado en tu sistema.
+
+1. **Clona el repositorio:**
+   ```bash
+   git clone https://github.com/tu-usuario/app_movil_pagos.git
+   cd app_movil_pagos
+   ```
+
+2. **Instala las dependencias:**
    ```bash
    npm install
    ```
 
-2. Start the app
-
+3. **Inicia el servidor de desarrollo:**
    ```bash
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+4. **Prueba la aplicación:**
+   - Descarga la aplicación **Expo Go** en tu dispositivo iOS o Android.
+   - Escanea el código QR que aparece en tu terminal.
+   - ¡Listo! La base de datos SQLite se inicializará automáticamente.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## 📁 Estructura del Proyecto
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+* `/src/app/` - Pantallas y navegación usando Expo Router.
+* `/src/components/` - Componentes de UI reutilizables (Tarjetas, Botones, Gráficos).
+* `/src/db/` - Lógica y esquemas de la base de datos SQLite (`operations.ts`, `database.ts`).
+* `/src/store/` - Estado global con Zustand.
+* `/src/constants/` - Definición de temas, paleta de colores oscuros, etc.
 
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-### Other setup steps
-
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## 📝 Licencia
+Este proyecto es de uso libre y personal.

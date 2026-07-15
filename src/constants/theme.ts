@@ -3,8 +3,6 @@
  * There are many other ways to style your app. For example, [Nativewind](https://www.nativewind.dev/), [Tamagui](https://tamagui.dev/), [unistyles](https://reactnativeunistyles.vercel.app), etc.
  */
 
-import '@/global.css';
-
 import { Platform } from 'react-native';
 
 export const Colors = {
@@ -14,13 +12,21 @@ export const Colors = {
     backgroundElement: '#F0F0F3',
     backgroundSelected: '#E0E1E6',
     textSecondary: '#60646C',
+    accent: '#00E5FF',
+    accentMuted: '#00E5FF33',
+    success: '#00E676',
+    danger: '#FF1744',
   },
   dark: {
     text: '#ffffff',
-    background: '#000000',
-    backgroundElement: '#212225',
-    backgroundSelected: '#2E3135',
-    textSecondary: '#B0B4BA',
+    background: '#0B0F19', // Deep dark blue / black
+    backgroundElement: '#141B2D', // Cards and elements
+    backgroundSelected: '#1C263F',
+    textSecondary: '#8B949E',
+    accent: '#00E5FF', // Cyan neon
+    accentMuted: '#00E5FF33',
+    success: '#00E676', // Green neon
+    danger: '#FF1744', // Red neon
   },
 } as const;
 
